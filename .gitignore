@@ -1,0 +1,15 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+
+# Generated data
+data/raw/
+data/clean/
+data/tataplay.db
+
+# Generated outputs
+outputs/
